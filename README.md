@@ -1,16 +1,27 @@
-## Hi there 👋
+![Header](header.png)
 
-<!--
-**CraftedByGina/CraftedByGina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi there, I’m Gina Castromonte 👋
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
+I enjoy building, learning, and experimenting with ideas that live at the intersection of creativity and technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ✨ About Me
+
+* 💻 Interested in creating well-crafted projects
+* 🌱 Always learning and exploring new tools and skills
+* 🤝 Open to collaboration and sharing ideas
+* 🧠 Curious, detail-oriented, and growth-focused
+
+### 📌 What You’ll Find Here
+
+* Personal projects and experiments
+* Works in progress and learning exercises
+* Repositories that reflect my evolving interests
+
+### 💬 Let’s Connect
+
+* Feel free to explore my repositories
+* Open an issue or start a discussion if something sparks your interest
+
+Thanks for stopping by! 😊
+
